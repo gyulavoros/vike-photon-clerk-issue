@@ -1,6 +1,6 @@
 {
   "scripts": {
-    "dev": "vike dev",
+    "dev": "bun run --bun vike dev",
     "build": "vike build",
     "preview": "vike build && vike preview",
     "lint": "biome lint --write .",
@@ -8,14 +8,16 @@
     "prod": "vike build && node ./dist/server/index.mjs"
   },
   "dependencies": {
-    "vike": "^0.4.247",
+    "@clerk/backend": "^2.24.0",
+    "@hono/clerk-auth": "^3.0.3",
     "@photonjs/hono": "^0.1.7",
+    "@universal-middleware/core": "^0.4.13",
     "hono": "^4.10.6",
-    "vike-photon": "^0.1.20",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
-    "vike-react": "^0.6.13",
-    "@universal-middleware/core": "^0.4.13"
+    "vike": "^0.4.247",
+    "vike-photon": "^0.1.20",
+    "vike-react": "^0.6.13"
   },
   "devDependencies": {
     "typescript": "^5.9.3",
